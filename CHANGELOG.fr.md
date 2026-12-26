@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=f7ba5dd61dd536561f109d791acc692ed43505920909ee789c85421b88ab2d66 -->
+<!-- phil-dev source-sha256=dec8279b2e4c8c0b246f2078a4a4e06eb44467d5391b686d249bbed7e59b0c8c -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/data-table-export` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.1-alpha - 2026-12-26
+
+### Modifié
+
+- Les dépendances de développement nomment `phil/bench`, qui exécute les bancs d'essai.
+
+### Sécurité
+
+- `FormulaGuard` met aussi une apostrophe devant un texte qui commence par un saut de ligne ou par un `＝`, `＋`, `－` ou
+  `＠` pleine largeur, après des espaces ou non : certains tableurs les lisent comme les signes ASCII (OWASP, injection
+  CSV).
 
 ## 0.2.0-alpha - 2026-12-15
 

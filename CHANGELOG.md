@@ -6,6 +6,17 @@ All notable changes to `phil/data-table-export` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.1-alpha - 2026-12-26
+
+### Changed
+
+- The development requirements name `phil/bench`, which runs the benchmarks.
+
+### Security
+
+- `FormulaGuard` also puts an apostrophe before a text that starts with a line feed or with a full-width `＝`, `＋`, `－`
+  or `＠`, after spaces or not: some spreadsheets read them as the ASCII signs (OWASP, CSV injection).
+
 ## 0.2.0-alpha - 2026-12-15
 
 ### Security
